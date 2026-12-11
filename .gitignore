@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.cinemaflow-token
+
+# Local runtime state
+apps/server/data/
+*.log
+
+# Build outputs
+dist/
+**/dist/
+apps/extension/build/
+packages/shared/dist/
+apps/server/dist/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+.vitest-cache/
+.pw-*/
+.pw-*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+

@@ -1,0 +1,198 @@
+/**
+ * Curated default rules derived from EasyList & EasyPrivacy conventions.
+ * Original filter lists: EasyList & EasyPrivacy (https://easylist.to / https://github.com/easylist/easylist)
+ * Licensed under GNU General Public License v3.0 and Creative Commons Attribution-ShareAlike 3.0 Unported.
+ * Users can download live upstream EasyList & EasyPrivacy updates in Settings -> Filter lists.
+ */
+
+export const BUNDLED_EASYLIST_ADS_TEXT = `! Title: CinemaFlow Bundled Ads Ruleset (EasyList-compatible)
+! Attribution: Based on EasyList (https://easylist.to) - GPLv3 / CC BY-SA 3.0
+!
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.com^
+||pagead2.googlesyndication.com^
+||tpc.googlesyndication.com^
+||amazon-adsystem.com^
+||ads.pubmatic.com^
+||hb.pubmatic.com^
+||adnxs.com^
+||ib.adnxs.com^
+||rubiconproject.com^
+||fastlane.rubiconproject.com^
+||openx.net^
+||casalemedia.com^
+||criteo.com^
+||criteo.net^
+||taboola.com^
+||outbrain.com^
+||mgid.com^
+||revcontent.com^
+||adroll.com^
+||media.net^
+||bidswitch.net^
+||smartadserver.com^
+||teads.tv^
+||yieldmo.com^
+||3lift.com^
+||sharethrough.com^
+||indexww.com^
+||lijit.com^
+||advertising.com^
+||adsrvr.org^
+||moatads.com^
+||serving-sys.com^
+||adform.net^
+||popads.net^$popup,script,subdocument
+||popcash.net^$popup,script,subdocument
+||propellerads.com^$popup,script,subdocument
+||exoclick.com^$popup,script,subdocument
+||juicyads.com^$popup,script,subdocument
+||trafficjunky.net^$popup,script,subdocument
+||hilltopads.net^$popup,script,subdocument
+||adsterra.com^$popup,script,subdocument
+||clickadu.com^$popup,script,subdocument
+||onclickalgo.com^$popup
+||pushame.com^$popup
+||syndication.realsrv.com^$popup
+||acscdn.com^$script,subdocument
+||vast.yimg.com^$xmlhttprequest,script
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script
+||an.yandex.ru^
+||ads.yahoo.com^
+||adtechus.com^
+||zedo.com^
+||exponential.com^
+||undertone.com^
+||quantserve.com^$third-party
+||buysellads.com^$third-party
+||carbonads.com^$third-party
+||adcolony.com^
+||applovin.com^
+||chartboost.com^
+||unityads.unity3d.com^
+||vungle.com^
+||inmobi.com^
+||ads-twitter.com^
+||ad.doubleclick.net^$third-party
+||mediavisor.doubleclick.net^
+||static.ads-twitter.com^$script
+||connect.facebook.net/signals/$script
+||pixel.adsafeprotected.com^
+||dt.adsafeprotected.com^
+||cdn.taboola.com^$script,third-party
+||widgets.outbrain.com^$script,subdocument,third-party
+||securepubads.g.doubleclick.net^$script,xmlhttprequest
+||ads.stickyadstv.com^
+||video-ad-stats.googlesyndication.com^
+||aax.amazon-adsystem.com^
+||s0.2mdn.net^$script,subdocument
+||adsafeprotected.com^$script,image
+||adserver.*^$third-party,script,subdocument
+/vast.xml$xmlhttprequest,third-party
+/vpaid.js$script,third-party
+/prebid.js$script,third-party
+/gpt.js$script,third-party
+! Exception rules to preserve legitimate media playback & auth CDNs
+@@||imasdk.googleapis.com^$domain=youtube.com|youtu.be
+@@||doubleclick.net^$domain=youtube.com
+@@||googlevideo.com^
+@@||akamaihd.net^$media
+@@||cloudfront.net^$media
+! Safe cosmetic ad selectors
+##.adsbygoogle
+##ins.adsbygoogle
+##[id^="div-gpt-ad"]
+##[data-ad-slot]
+##[data-google-query-id]
+##.sponsored-ad-banner
+##.ad-banner-wrapper
+##.floating-ad-container
+##.popunder-overlay
+`;
+
+export const BUNDLED_EASYPRIVACY_TEXT = `! Title: CinemaFlow Bundled Privacy Ruleset (EasyPrivacy-compatible)
+! Attribution: Based on EasyPrivacy (https://easylist.to) - GPLv3 / CC BY-SA 3.0
+!
+||google-analytics.com^$script,image,xmlhttprequest,ping,third-party
+||ssl.google-analytics.com^$script,image,xmlhttprequest,third-party
+||www.google-analytics.com^$script,image,xmlhttprequest,third-party
+||analytics.google.com^$xmlhttprequest,ping,third-party
+||googletagmanager.com/gtag/js$script,third-party
+||googletagmanager.com/gtm.js$script,third-party
+||stats.g.doubleclick.net^
+||mc.yandex.ru^$script,image,xmlhttprequest,third-party
+||scorecardresearch.com^$third-party
+||b.scorecardresearch.com^$third-party
+||sb.scorecardresearch.com^$third-party
+||hotjar.com^$script,xmlhttprequest,third-party
+||static.hotjar.com^$script,third-party
+||script.hotjar.com^$script,third-party
+||mixpanel.com^$script,xmlhttprequest,third-party
+||api.mixpanel.com^$xmlhttprequest,ping,third-party
+||cdn.mxpnl.com^$script,third-party
+||segment.io^$script,xmlhttprequest,third-party
+||api.segment.io^$xmlhttprequest,ping,third-party
+||cdn.segment.com^$script,third-party
+||amplitude.com^$script,xmlhttprequest,third-party
+||api.amplitude.com^$xmlhttprequest,ping,third-party
+||fullstory.com^$script,xmlhttprequest,third-party
+||rs.fullstory.com^$script,third-party
+||clarity.ms^$script,xmlhttprequest,third-party
+||www.clarity.ms^$script,third-party
+||bat.bing.com^$script,image,third-party
+||tr.snapchat.com^$script,image,third-party
+||analytics.tiktok.com^$script,xmlhttprequest,third-party
+||ct.pinterest.com^$script,image,third-party
+||px.ads.linkedin.com^$image,third-party
+||snap.licdn.com^$script,third-party
+||pixel.facebook.com^$image,third-party
+||www.facebook.com/tr$image,script,third-party
+||browser-intake-datadoghq.com^$xmlhttprequest,ping,third-party
+||sentry.io/api/$xmlhttprequest,third-party
+||bam.nr-data.net^$xmlhttprequest,ping,third-party
+||js-agent.newrelic.com^$script,third-party
+||omtrdc.net^$third-party
+||2o7.net^$third-party
+||demdex.net^$third-party
+||krxd.net^$third-party
+||bluekai.com^$third-party
+||rlcdn.com^$third-party
+||exelator.com^$third-party
+||mathtag.com^$third-party
+||tapad.com^$third-party
+||agkn.com^$third-party
+||liveramp.com^$third-party
+||pippio.com^$third-party
+||branch.io^$script,xmlhttprequest,third-party
+||app.link^$ping,xmlhttprequest,third-party
+||chartbeat.com^$script,image,third-party
+||ping.chartbeat.net^$image,ping,third-party
+||quantcount.com^$image,third-party
+||pixel.quantserve.com^$image,third-party
+||imrworldwide.com^$third-party
+||crazyegg.com^$script,third-party
+||mouseflow.com^$script,third-party
+||luckyorange.com^$script,third-party
+||heapanalytics.com^$script,xmlhttprequest,third-party
+||kissmetrics.com^$script,third-party
+||optimizely.com^$script,third-party
+`;
+
+export const BUNDLED_POPUP_DOMAINS: readonly string[] = [
+  'popads.net',
+  'popcash.net',
+  'propellerads.com',
+  'exoclick.com',
+  'juicyads.com',
+  'trafficjunky.net',
+  'hilltopads.net',
+  'adsterra.com',
+  'clickadu.com',
+  'onclickalgo.com',
+  'pushame.com',
+  'syndication.realsrv.com',
+  'out.reddit.com',
+];
+
